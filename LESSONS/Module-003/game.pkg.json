@@ -1,0 +1,21 @@
+{
+ "format": "HNPKG001",
+ "size": 485663826,
+ "parts": [
+  {
+   "file": "game.pkg.000",
+   "offset": 0,
+   "size": 199229440
+  },
+  {
+   "file": "game.pkg.001",
+   "offset": 199229440,
+   "size": 199229440
+  },
+  {
+   "file": "game.pkg.002",
+   "offset": 398458880,
+   "size": 87204946
+  }
+ ]
+}

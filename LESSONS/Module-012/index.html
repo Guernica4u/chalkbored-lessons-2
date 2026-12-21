@@ -105,7 +105,7 @@
       script.src = loaderUrl;
       script.onload = async () => {
         if (!window.crossOriginIsolated) {
-          if (framed) unityShowBanner("This one can't run in this tab. Update Chrome, or right-click the card and open it in a normal tab.", "error");
+          if (framed) unityShowBanner("This one needs a newer version of Chrome or Edge.", "error");
           return;   // on its own in a tab, the page is about to reload
         }
         try {

@@ -32,3 +32,5 @@
   Cache-Control: public, max-age=86400
 /*
   Access-Control-Allow-Origin: *
+/LESSONS/Module-012/*
+  Document-Isolation-Policy: isolate-and-require-corp

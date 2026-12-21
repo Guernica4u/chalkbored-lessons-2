@@ -20,6 +20,8 @@ const lines = [];
 for (const ext of MEDIA) lines.push(`/*.${ext}`, '  Cache-Control: public, max-age=86400');
 // every lesson file may be read from other pages: the connection check on the main site reads ping.txt and two lesson pages
 lines.push('/*', '  Access-Control-Allow-Origin: *');
+// Module-012 uses threads, which need an isolated page; this header also works inside Study Hall's cloaked tab
+lines.push('/LESSONS/Module-012/*', '  Document-Isolation-Policy: isolate-and-require-corp');
 writeFileSync('_headers', lines.join('\n') + '\n');
 
 // packed.json: packed Unity files (gzip, or Unity's brotli). worker.js sends them as they are,
